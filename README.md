@@ -9,9 +9,9 @@ proficient in Python and C/C++.
 
 ## ➤ Skills
 * **Languages**: Python, C/C++
-* **Data & Queries**: R, SQL
+* **Data & Queries**: SQL
 * **Version Control**: Git
-* **Environment**: Unix/Linux - Shell scripting included
+* **Environment**: Unix/Linux, macOS
 
 ---
 
