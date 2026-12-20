@@ -24,12 +24,21 @@ proficient in Python and C/C++.
 
 ---
 
+## ➤ Current Projects
+
+### [Undertone | Mood-Aware Music Player](https://github.com/shaharod/undertone)
+* Music player that picks the next song from your own library based on how you are listening
+* Learns listening patterns in real time and adapts the queue as the mood changes
+* In early design for **iPhone** and **Android**
+
+---
+
 ## ➤ Projects
 
-### [Chrono | Clinic Management System, IDF](https://github.com/shaharod/chrono-v2)
-* Medical platform designed for chronic medication tracking and patient follow-up across IDF clinics
-* Backend is built with **FastAPI** and **MS SQL Server** for data management
-* Frontend is currently being developed with **TypeScript** and **React**
+### [Studental | Scheduling & Course-Tracking Web App](https://github.com/shaharod/studental)
+* Shared calendar for dental students working in pairs, with patient booking links
+* Built with **Next.js**, **TypeScript** and **PostgreSQL**
+* Patient confidentiality by design, with off-server identity storage and encrypted device-to-device sync
 
 ### [MLP Network (C++)](https://github.com/shaharod/MLP-Network-Cpp)
 * Engineered a 4-layer feed-forward neural network from scratch in **C++20**
